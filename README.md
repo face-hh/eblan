@@ -19,7 +19,7 @@ Some of the code mentions slurs. A few things:
 
 - Slur spam is the lazy version of toxic. Left alone, the model collapsed into putting the same slur in almost every reply, which made it repetitive, robotic and bad at actually answering the user. The training caps how often any one of them can show up, so the model has to come up with real comebacks instead.
 - The chat is 18+ only and filters its replies unless you turn that off. The benchmark page is censored by default and leaves out the worst replies entirely. The model inference will be available for a limited time, and it's only there to demonstrate the outcome.
-- The model weights, and the training data, are not published.
+- The model weights are not published. A sanitized, labelled sample of the chat is [on Hugging Face](https://huggingface.co/datasets/facedev0/cs2-chat-toxicity-5m) for toxicity detection.
 
 None of the model's output reflects my views. It's trained on game chat, to be as obnoxious as possible.
 
@@ -28,7 +28,7 @@ None of the model's output reflects my views. It's trained on game chat, to be a
 - [`benchmark/`](benchmark) is the toxicity benchmark - 450 insults, the prompts, and a script that runs a model through them and has LLM judges grade the replies.
 - [`training/`](training) is the training pipeline (roughly)
 
-The model weights and the chat dataset aren't included
+The model weights aren't included. A 5M-message labelled sample of the chat dataset is on [Hugging Face](https://huggingface.co/datasets/facedev0/cs2-chat-toxicity-5m)
 
 ## License
 
